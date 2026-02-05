@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Config
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Model checkpoints (Optional: keep if you want to version control models, ignore if too large)
+# ml/saved_models/*.pkl
+# ml/saved_models/*.json
